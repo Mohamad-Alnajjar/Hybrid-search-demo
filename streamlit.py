@@ -5,12 +5,21 @@ import os
 # Load data and set up DB + BM25 once
 @st.cache_resource
 def load_resources():
-    #get the path from directory
-    path = os.path.join(os.getcwd(), "students_dataset_refined.json")
-    texts, ids = json_to_text_and_ids(path)
-    collection = setup_vector_database(texts, ids)
-    bm25 = setup_bm25_index(texts)
-    return texts, ids, collection, bm25
+    try:
+        #get the path from directory
+        path = os.path.join(os.getcwd(), "students_dataset_refined.json")
+        texts, ids = json_to_text_and_ids(path)
+        
+        with st.spinner("Setting up vector database..."):
+            collection = setup_vector_database(texts, ids)
+        
+        with st.spinner("Setting up BM25 index..."):
+            bm25 = setup_bm25_index(texts)
+        
+        return texts, ids, collection, bm25
+    except Exception as e:
+        st.error(f"Error loading resources: {e}")
+        st.stop()
 
 texts, ids, collection, bm25 = load_resources()
 

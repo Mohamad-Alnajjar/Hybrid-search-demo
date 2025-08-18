@@ -1,32 +1,86 @@
-import chromadb
-chroma_client = chromadb.Client()
-import chromadb.utils.embedding_functions as embedding_functions
 import json
-from typing import Tuple, List
+from typing import Tuple, List, Optional
 from rank_bm25 import BM25Okapi # type: ignore
+import numpy as np
+
+# Try to import ChromaDB, but provide fallback if it fails
+try:
+    import chromadb
+    import chromadb.utils.embedding_functions as embedding_functions
+    CHROMADB_AVAILABLE = True
+except Exception as e:
+    print(f"ChromaDB not available: {e}")
+    CHROMADB_AVAILABLE = False
+    # Fallback imports
+    from sentence_transformers import SentenceTransformer
+    from sklearn.metrics.pairwise import cosine_similarity
 
 def setup_vector_database(documents, ids):
+    if CHROMADB_AVAILABLE:
+        try:
+            # Use in-memory client for cloud deployment compatibility
+            chroma_client = chromadb.Client()
 
-    # Use in-memory client for cloud deployment compatibility
-    chroma_client = chromadb.Client()
+            sentence_transformer_ef = embedding_functions.SentenceTransformerEmbeddingFunction(
+                model_name="sentence-transformers/distiluse-base-multilingual-cased-v2"
+            )
 
-    sentence_transformer_ef = embedding_functions.SentenceTransformerEmbeddingFunction(
-        model_name="sentence-transformers/distiluse-base-multilingual-cased-v2"
-    )
+            # Use create_collection for in-memory client (starts fresh each time)
+            collection = chroma_client.create_collection(
+                name="my_collection",
+                embedding_function=sentence_transformer_ef, # type: ignore
+                metadata={"hnsw:space": "cosine"}  
+            )
 
-    # Use create_collection for in-memory client (starts fresh each time)
-    collection = chroma_client.create_collection(
-        name="my_collection",
-        embedding_function=sentence_transformer_ef, # type: ignore
-        metadata={"hnsw:space": "cosine"}  
-    )
+            collection.upsert(
+                documents=documents,
+                ids=ids
+            )
 
-    collection.upsert(
-        documents=documents,
-        ids=ids
-    )
+            return collection
+        except Exception as e:
+            print(f"ChromaDB failed, using fallback: {e}")
+            return setup_fallback_vector_database(documents, ids)
+    else:
+        return setup_fallback_vector_database(documents, ids)
 
-    return collection
+def setup_fallback_vector_database(documents, ids):
+    """Fallback vector database using sentence-transformers + sklearn"""
+    print("Using fallback vector search (sentence-transformers + sklearn)")
+    
+    # Load the model
+    model = SentenceTransformer('sentence-transformers/distiluse-base-multilingual-cased-v2')
+    
+    # Generate embeddings
+    embeddings = model.encode(documents)
+    
+    # Return a simple object that mimics ChromaDB collection interface
+    class FallbackCollection:
+        def __init__(self, embeddings, documents, ids, model):
+            self.embeddings = embeddings
+            self.documents = documents
+            self.ids = ids
+            self.model = model
+        
+        def query(self, query_texts, n_results=5):
+            query_embedding = self.model.encode(query_texts)
+            
+            # Calculate cosine similarities
+            similarities = cosine_similarity(query_embedding, self.embeddings)[0]
+            
+            # Get top results
+            top_indices = np.argsort(similarities)[::-1][:n_results]
+            top_similarities = similarities[top_indices]
+            
+            # Convert similarities to distances (ChromaDB uses distances)
+            distances = 1 - top_similarities
+            
+            return {
+                "ids": [[self.ids[i] for i in top_indices]],
+                "distances": [distances.tolist()]
+            }
+    
+    return FallbackCollection(embeddings, documents, ids, model)
 
 def setup_bm25_index(documents):
     tokenized_corpus = [doc.lower().split() for doc in documents]
