@@ -7,17 +7,18 @@ from rank_bm25 import BM25Okapi # type: ignore
 
 def setup_vector_database(documents, ids):
 
-    chroma_client = chromadb.PersistentClient(path="./chroma_db")
+    # Use in-memory client for cloud deployment compatibility
+    chroma_client = chromadb.Client()
 
     sentence_transformer_ef = embedding_functions.SentenceTransformerEmbeddingFunction(
         model_name="sentence-transformers/distiluse-base-multilingual-cased-v2"
     )
 
-    # switch `create_collection` to `get_or_create_collection` to avoid creating a new collection every time
-    collection = chroma_client.get_or_create_collection(
+    # Use create_collection for in-memory client (starts fresh each time)
+    collection = chroma_client.create_collection(
         name="my_collection",
         embedding_function=sentence_transformer_ef, # type: ignore
-        configuration={"hnsw": {"space": "cosine"}}  
+        metadata={"hnsw:space": "cosine"}  
     )
 
     collection.upsert(
