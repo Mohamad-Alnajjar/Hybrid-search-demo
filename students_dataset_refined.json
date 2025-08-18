@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "age": 22,
+    "college": "MIT",
+    "major": "Computer Science",
+    "gpa": 3.9 ,
+    "graduation_year": 2024,
+    "skills": ["Python", "Machine Learning", "Finance"],
+    "career_interests": ["AI Research", "Quantitative Analysis"],
+    "industries": ["Finance", "Technology"],
+    "projects": [
+      {
+        "title": "Stock Predictor",
+        "description": "Built a deep learning model to predict stock market trends",
+        "technologies": ["Python", "TensorFlow"],
+        "duration": "6 months"
+      }
+    ],
+    "self_introduction": "I love combining finance with AI to solve real-world problems."
+  },
+  {
+    "id": 2,
+    "name": "Brian Lee",
+    "age": 23,
+    "college": "Stanford University",
+    "major": "Computer Science",
+    "gpa": 3.7,
+    "graduation_year": 2025,
+    "skills": ["C++", "Signal Processing", "Neural Networks"],
+    "career_interests": ["Embedded Systems", "AI Hardware"],
+    "industries": ["Semiconductors", "Robotics"],
+    "projects": [
+      {
+        "title": "Smart Drone Controller",
+        "description": "Designed a control system for autonomous drones using neural networks",
+        "technologies": ["C++", "ROS", "PyTorch"],
+        "duration": "8 months"
+      }
+    ],
+    "self_introduction": "Passionate about building intelligent hardware systems."
+  },
+  {
+    "id": 3,
+    "name": "Carla Mendes",
+    "age": 21,
+    "college": "Harvard University",
+    "major": "Artificial Intelligence",
+    "gpa": 3.8,
+    "graduation_year": 2024,
+    "skills": ["NLP", "Python", "Data Analysis"],
+    "career_interests": ["Natural Language Processing", "AI Research"],
+    "industries": ["Technology", "Education"],
+    "projects": [
+      {
+        "title": "Chatbot for Education",
+        "description": "Built an NLP-based chatbot to assist students with homework",
+        "technologies": ["Python", "SpaCy", "TensorFlow"],
+        "duration": "5 months"
+      }
+    ],
+    "self_introduction": "Excited about creating AI systems that understand human language."
+  },
+  {
+    "id": 4,
+    "name": "David Kim",
+    "age": 24,
+    "college": "Carnegie Mellon University",
+    "major": "Artificial Intelligence",
+    "gpa": 3.95,
+    "graduation_year": 2023,
+    "skills": ["Deep Learning", "Computer Vision", "Python"],
+    "career_interests": ["Computer Vision", "Autonomous Vehicles"],
+    "industries": ["Automotive", "Technology"],
+    "projects": [
+      {
+        "title": "Self-Driving Car Perception",
+        "description": "Built a CNN-based system for object detection in autonomous driving",
+        "technologies": ["Python", "PyTorch", "OpenCV"],
+        "duration": "1 year"
+      }
+    ],
+    "self_introduction": "AI should empower people and make technology safer."
+  },
+  {
+    "id": 5,
+    "name": "Eve Summers",
+    "age": 22,
+    "college": "Rhode Island School of Design",
+    "major": "Graphic Design",
+    "gpa": 3.6,
+    "graduation_year": 2024,
+    "skills": ["Illustrator", "Photoshop", "Branding"],
+    "career_interests": ["UI/UX Design", "Brand Identity"],
+    "industries": ["Design", "Advertising"],
+    "projects": [
+      {
+        "title": "Brand Redesign",
+        "description": "Redesigned brand visuals for a local startup",
+        "technologies": ["Illustrator", "Photoshop"],
+        "duration": "3 months"
+      }
+    ],
+    "self_introduction": "I enjoy creating visual stories that resonate with people."
+  },
+  {
+    "id": 6,
+    "name": "Franklin Torres",
+    "age": 23,
+    "college": "Parsons School of Design",
+    "major": "Industrial Design",
+    "gpa": 3.7,
+    "graduation_year": 2025,
+    "skills": ["CAD", "3D Modeling", "Prototyping"],
+    "career_interests": ["Product Design", "Ergonomics"],
+    "industries": ["Design", "Manufacturing"],
+    "projects": [
+      {
+        "title": "Ergonomic Chair",
+        "description": "Designed and prototyped an ergonomic office chair",
+        "technologies": ["SolidWorks", "3D Printing"],
+        "duration": "6 months"
+      }
+    ],
+    "self_introduction": "I am passionate about designing products that improve everyday life."
+  },
+  {
+    "id": 7,
+    "name": "Grace Liu",
+    "age": 22,
+    "college": "RISD",
+    "major": "Fashion Design",
+    "gpa": 2.9,
+    "graduation_year": 2024,
+    "skills": ["Sketching", "Textiles", "Trend Analysis"],
+    "career_interests": ["Fashion Design", "Sustainable Clothing"],
+    "industries": ["Fashion", "Design"],
+    "projects": [
+      {
+        "title": "Sustainable Collection",
+        "description": "Designed a collection using eco-friendly materials",
+        "technologies": ["Sketching", "Textile Design"],
+        "duration": "4 months"
+      }
+    ],
+    "self_introduction": "Fashion is my canvas to express sustainability and creativity."
+  },
+  {
+    "id": 8,
+    "name": "Henry Adams",
+    "age": 23,
+    "college": "UC Berkeley",
+    "major": "Software Engineering",
+    "gpa": 3.85,
+    "graduation_year": 2024,
+    "skills": ["Python", "JavaScript", "React"],
+    "career_interests": ["Full Stack Development", "Web Applications"],
+    "industries": ["Technology", "Startups"],
+    "projects": [
+      {
+        "title": "Task Manager App",
+        "description": "Built a full-stack app to manage tasks with user authentication",
+        "technologies": ["React", "Node.js", "MongoDB"],
+        "duration": "5 months"
+      }
+    ],
+    "self_introduction": "I love building apps that make life easier for users."
+  },
+  {
+    "id": 9,
+    "name": "Isabel Martinez",
+    "age": 21,
+    "college": "Georgia Tech",
+    "major": "Software Engineering",
+    "gpa": 3.75,
+    "graduation_year": 2025,
+    "skills": ["Java", "Spring Boot", "SQL"],
+    "career_interests": ["Backend Development", "Enterprise Applications"],
+    "industries": ["Technology", "Finance"],
+    "projects": [
+      {
+        "title": "Banking API",
+        "description": "Developed a REST API for managing banking transactions",
+        "technologies": ["Java", "Spring Boot", "MySQL"],
+        "duration": "6 months"
+      }
+    ],
+    "self_introduction": "I enjoy designing scalable backend systems for businesses."
+  },
+  {
+    "id": 10,
+    "name": "Jack Wang",
+    "age": 22,
+    "college": "Carnegie Mellon University",
+    "major": "Software Engineering",
+    "gpa": 3.9,
+    "graduation_year": 2024,
+    "skills": ["C#", ".NET", "Azure"],
+    "career_interests": ["Cloud Development", "Enterprise Software"],
+    "industries": ["Technology", "Cloud Computing"],
+    "projects": [
+      {
+        "title": "Inventory Management System",
+        "description": "Built a cloud-based inventory tracking system",
+        "technologies": ["C#", ".NET", "Azure"],
+        "duration": "7 months"
+      }
+    ],
+    "self_introduction": "I am passionate about building cloud applications for real-world problems."
+  },
+  {
+    "id": 11,
+    "name": "Karen Smith",
+    "age": 23,
+    "college": "NYU",
+    "major": "Marketing",
+    "gpa": 3.7,
+    "graduation_year": 2025,
+    "skills": ["Social Media", "SEO", "Content Creation"],
+    "career_interests": ["Digital Marketing", "Brand Strategy"],
+    "industries": ["Marketing", "Advertising"],
+    "projects": [
+      {
+        "title": "Social Media Campaign",
+        "description": "Launched a campaign that increased engagement by 35%",
+        "technologies": ["Instagram", "Canva", "Google Analytics"],
+        "duration": "3 months"
+      }
+    ],
+    "self_introduction": "I love helping brands connect with their audience online."
+  },
+  {
+    "id": 12,
+    "name": "Leo Garcia",
+    "age": 22,
+    "college": "UCLA",
+    "major": "Marketing & Communications",
+    "gpa": 3.8,
+    "graduation_year": 2024,
+    "skills": ["Content Writing", "SEO", "Video Production"],
+    "career_interests": ["Content Marketing", "Social Media Strategy"],
+    "industries": ["Marketing", "Media"],
+    "projects": [
+      {
+        "title": "YouTube Channel Strategy",
+        "description": "Created a content plan that grew subscribers by 20%",
+        "technologies": ["YouTube Studio", "Final Cut Pro", "SEO"],
+        "duration": "4 months"
+      }
+    ],
+    "self_introduction": "I aim to craft content that engages and informs audiences."
+  },
+  {
+    "id": 13,
+    "name": "Mia Chen",
+    "age": 21,
+    "college": "Boston University",
+    "major": "Marketing",
+    "gpa": 2,
+    "graduation_year": 2025,
+    "skills": ["Advertising", "Graphic Design", "Social Media"],
+    "career_interests": ["Brand Marketing", "Digital Campaigns"],
+    "industries": ["Marketing", "Advertising"],
+    "projects": [
+      {
+        "title": "Instagram Ad Campaign",
+        "description": "Designed visuals and messaging for a campaign that boosted engagement",
+        "technologies": ["Canva", "Instagram Ads", "Photoshop"],
+        "duration": "3 months"
+      }
+    ],
+    "self_introduction": "I enjoy creating campaigns that leave a strong impact."
+  },
+  {
+    "id": 14,
+    "name": "Nina Patel",
+    "age": 22,
+    "college": "RISD",
+    "major": "UI/UX Design",
+    "gpa": 2.5,
+    "graduation_year": 2024,
+    "skills": ["Figma", "Sketch", "User Research"],
+    "career_interests": ["UI/UX Design", "Interaction Design"],
+    "industries": ["Design", "Technology"],
+    "projects": [
+      {
+        "title": "Mobile App Redesign",
+        "description": "Redesigned the interface for a mobile app to improve usability",
+        "technologies": ["Figma", "Sketch"],
+        "duration": "4 months"
+      }
+    ],
+    "self_introduction": "I love crafting intuitive and beautiful user experiences."
+  },
+  {
+    "id": 15,
+    "name": "Omar Hassan",
+    "age": 23,
+    "college": "Pratt Institute",
+    "major": "Design",
+    "gpa": 3.8,
+    "graduation_year": 2025,
+    "skills": ["Illustrator", "3D Modeling", "Branding"],
+    "career_interests": ["Product Design", "Visual Storytelling"],
+    "industries": ["Design", "Marketing"],
+    "projects": [
+      {
+        "title": "3D Product Visualization",
+        "description": "Created realistic 3D product renders for marketing campaigns",
+        "technologies": ["Blender", "Illustrator"],
+        "duration": "5 months"
+      }
+    ],
+    "self_introduction": "I enjoy bringing ideas to life through visual storytelling."
+  },
+
+  {
+    "id": 16,
+    "name": "佐藤 翔太",
+    "age": 22,
+    "college": "東京大学",
+    "major": "人工知能",
+    "gpa": 3.9,
+    "graduation_year": 2024,
+    "skills": ["Python", "機械学習", "データ分析"],
+    "career_interests": ["機械学習研究", "AI開発"],
+    "industries": ["テクノロジー", "教育"],
+    "projects": [
+      {
+        "title": "株価予測モデル",
+        "description": "深層学習を用いて株価の動向を予測するモデルを構築",
+        "technologies": ["Python", "TensorFlow"],
+        "duration": "6ヶ月"
+      }
+    ],
+    "self_introduction": "AIで社会の課題を解決することに興味があります。"
+  },
+  {
+    "id": 17,
+    "name": "鈴木 美咲",
+    "age": 23,
+    "college": "京都大学",
+    "major": "人工知能",
+    "gpa": 3.8,
+    "graduation_year": 2025,
+    "skills": ["Python", "自然言語処理", "データ解析"],
+    "career_interests": ["NLP研究", "チャットボット開発"],
+    "industries": ["テクノロジー", "教育"],
+    "projects": [
+      {
+        "title": "教育用チャットボット",
+        "description": "学生向けに自然言語処理を使った学習支援チャットボットを開発",
+        "technologies": ["Python", "SpaCy", "TensorFlow"],
+        "duration": "5ヶ月"
+      }
+    ],
+    "self_introduction": "人間の言語を理解するAIの開発に情熱があります。"
+  },
+  {
+    "id": 18,
+    "name": "高橋 健",
+    "age": 24,
+    "college": "大阪大学",
+    "major": "人工知能",
+    "gpa": 3.95,
+    "graduation_year": 2023,
+    "skills": ["Deep Learning", "コンピュータビジョン", "Python"],
+    "career_interests": ["CV研究", "自動運転"],
+    "industries": ["自動車", "テクノロジー"],
+    "projects": [
+      {
+        "title": "自動運転物体認識",
+        "description": "CNNを用いた自動運転向け物体検出システムを構築",
+        "technologies": ["Python", "PyTorch", "OpenCV"],
+        "duration": "1年"
+      }
+    ],
+    "self_introduction": "安全で便利な自動運転技術を作りたいです。"
+  },
+  {
+    "id": 19,
+    "name": "田中 彩",
+    "age": 22,
+    "college": "武蔵野美術大学",
+    "major": "グラフィックデザイン",
+    "gpa": 3.7,
+    "graduation_year": 2024,
+    "skills": ["Illustrator", "Photoshop", "ブランディング"],
+    "career_interests": ["UI/UXデザイン", "ブランドデザイン"],
+    "industries": ["デザイン", "広告"],
+    "projects": [
+      {
+        "title": "スタートアップブランド刷新",
+        "description": "地元のスタートアップのブランドデザインをリニューアル",
+        "technologies": ["Illustrator", "Photoshop"],
+        "duration": "3ヶ月"
+      }
+    ],
+    "self_introduction": "人々に響くビジュアルストーリーを作るのが好きです。"
+  },
+  {
+    "id": 20,
+    "name": "中村 翔子",
+    "age": 23,
+    "college": "多摩美術大学",
+    "major": "インダストリアルデザイン",
+    "gpa": 3.8,
+    "graduation_year": 2025,
+    "skills": ["CAD", "3Dモデリング", "プロトタイピング"],
+    "career_interests": ["プロダクトデザイン", "人間工学"],
+    "industries": ["デザイン", "製造業"],
+    "projects": [
+      {
+        "title": "エルゴノミックチェア",
+        "description": "オフィス向けのエルゴノミックチェアをデザイン・プロトタイプ化",
+        "technologies": ["SolidWorks", "3Dプリンタ"],
+        "duration": "6ヶ月"
+      }
+    ],
+    "self_introduction": "日常生活を改善する製品デザインが好きです。"
+  },
+  {
+    "id": 21,
+    "name": "小林 大輔",
+    "age": 22,
+    "college": "武蔵野美術大学",
+    "major": "ファッションデザイン",
+    "gpa": 3.75,
+    "graduation_year": 2024,
+    "skills": ["スケッチ", "テキスタイル", "トレンド分析"],
+    "career_interests": ["ファッションデザイン", "サステナブル"],
+    "industries": ["ファッション", "デザイン"],
+    "projects": [
+      {
+        "title": "サステナブルコレクション",
+        "description": "環境に優しい素材でコレクションをデザイン",
+        "technologies": ["スケッチ", "テキスタイルデザイン"],
+        "duration": "4ヶ月"
+      }
+    ],
+    "self_introduction": "持続可能で創造的なファッションが目標です。"
+  },
+  {
+    "id": 22,
+    "name": "森 亮太",
+    "age": 23,
+    "college": "東京工業大学",
+    "major": "ソフトウェア工学",
+    "gpa": 3.85,
+    "graduation_year": 2024,
+    "skills": ["Python", "JavaScript", "React"],
+    "career_interests": ["フルスタック開発", "Webアプリ"],
+    "industries": ["テクノロジー", "スタートアップ"],
+    "projects": [
+      {
+        "title": "タスク管理アプリ",
+        "description": "ユーザー認証付きのタスク管理アプリを開発",
+        "technologies": ["React", "Node.js", "MongoDB"],
+        "duration": "5ヶ月"
+      }
+    ],
+    "self_introduction": "使いやすいアプリを作るのが好きです。"
+  },
+  {
+    "id": 23,
+    "name": "伊藤 花子",
+    "age": 21,
+    "college": "京都大学",
+    "major": "ソフトウェア工学",
+    "gpa": 3.75,
+    "graduation_year": 2025,
+    "skills": ["Java", "Spring Boot", "SQL"],
+    "career_interests": ["バックエンド開発", "企業向けシステム"],
+    "industries": ["テクノロジー", "金融"],
+    "projects": [
+      {
+        "title": "銀行API開発",
+        "description": "銀行取引を管理するREST APIを開発",
+        "technologies": ["Java", "Spring Boot", "MySQL"],
+        "duration": "6ヶ月"
+      }
+    ],
+    "self_introduction": "スケーラブルなシステム開発に興味があります。"
+  },
+  {
+    "id": 24,
+    "name": "加藤 翔",
+    "age": 22,
+    "college": "早稲田大学",
+    "major": "ソフトウェア工学",
+    "gpa": 3.9,
+    "graduation_year": 2024,
+    "skills": ["C#", ".NET", "Azure"],
+    "career_interests": ["クラウド開発", "企業向けソフトウェア"],
+    "industries": ["テクノロジー", "クラウドコンピューティング"],
+    "projects": [
+      {
+        "title": "在庫管理システム",
+        "description": "クラウドベースの在庫管理システムを構築",
+        "technologies": ["C#", ".NET", "Azure"],
+        "duration": "7ヶ月"
+      }
+    ],
+    "self_introduction": "実用的なクラウドアプリを作ることが目標です。"
+  },
+  {
+    "id": 25,
+    "name": "山田 美咲",
+    "age": 23,
+    "college": "慶應義塾大学",
+    "major": "マーケティング",
+    "gpa": 3.7,
+    "graduation_year": 2025,
+    "skills": ["SNS運用", "SEO", "コンテンツ作成"],
+    "career_interests": ["デジタルマーケティング", "ブランド戦略"],
+    "industries": ["マーケティング", "広告"],
+    "projects": [
+      {
+        "title": "SNSキャンペーン",
+        "description": "新商品のSNSキャンペーンを企画・実施",
+        "technologies": ["Instagram", "Facebook", "Twitter"],
+        "duration": "2ヶ月"
+      }
+    ]
+  }
+]
