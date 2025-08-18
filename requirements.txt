@@ -1,5 +1,5 @@
-streamlit==1.28.0
-sentence-transformers==2.2.2
-chromadb==0.4.15
-numpy==1.24.3
-rank-bm25==0.2.2
+streamlit
+sentence-transformers
+chromadb
+numpy
+rank-bm25
