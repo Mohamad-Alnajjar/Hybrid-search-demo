@@ -1,4 +1,4 @@
-# Hybrid Search Demo
+# Hybrid Search Demo GG
 
 A semantic search application that combines dense vector search with sparse BM25 search for finding relevant students from a dataset.
 
